@@ -2,7 +2,7 @@
 
 **Evidence-powered AI research assistant for analysing factual claims.**
 
-Built by **Aryan Patek** for the IRYS *Prove & Build* challenge.
+Built by **Aryan Patel** for the IRYS *Prove & Build* challenge.
 
 ClaimTrace AI helps users break text into factual claims, retrieve relevant public-web evidence, and inspect supporting or potentially contradictory sources. It is a research-assistance tool—not an authoritative fact-checking authority.
 
