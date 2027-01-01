@@ -266,3 +266,273 @@ button { -webkit-tap-highlight-color: transparent; }
 .about-modal p { color: #758094; line-height: 1.65; }
 .about-divider { height: 1px; margin: 20px 0; background: #edf0f5; }
 .modal-done { margin-top: 14px; }
+
+/* ==========================================
+   CLAIMTRACE AI — MOBILE RESPONSIVE FIX
+   ========================================== */
+
+@media (max-width: 700px) {
+  /* Remove desktop sidebar on mobile */
+  .sidebar {
+    display: none !important;
+  }
+
+  /* Restore full screen width */
+  .main-content {
+    width: 100%;
+    min-height: 100vh;
+    margin-left: 0 !important;
+  }
+
+  /* Mobile header */
+  .topbar {
+    height: 56px;
+    padding: 0 17px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+  }
+
+  /* Main page spacing */
+  .page-content {
+    width: 100%;
+    padding: 25px 16px 20px;
+  }
+
+  /* Hero section */
+  .hero {
+    padding: 12px 2px 27px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: .7px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 39px);
+    line-height: 1.18;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero > p {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .hero-points {
+    gap: 12px;
+    font-size: 10px;
+  }
+
+  /* Stack analysis and guide cards */
+  .workspace-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .surface {
+    width: 100%;
+    min-width: 0;
+    border-radius: 14px;
+  }
+
+  .input-card,
+  .guide-card {
+    padding: 19px 16px;
+  }
+
+  .card-heading {
+    gap: 10px;
+  }
+
+  .card-heading h2,
+  .guide-card h2 {
+    font-size: 19px;
+  }
+
+  .card-heading p,
+  .guide-intro {
+    font-size: 12px;
+  }
+
+  /* Mobile-friendly form fields */
+  .text-input,
+  .research-input {
+    width: 100%;
+    max-width: 100%;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .text-input {
+    height: 49px;
+  }
+
+  .research-input {
+    min-height: 190px;
+    padding: 13px;
+    line-height: 1.65;
+  }
+
+  .textarea-heading {
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sample-button {
+    font-size: 11px;
+    min-height: 36px;
+  }
+
+  .input-meta {
+    flex-wrap: wrap;
+    font-size: 10px;
+  }
+
+  .primary-button {
+    min-height: 48px;
+    font-size: 13px;
+  }
+
+  /* Guide section */
+  .process-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  /* Results */
+  .results-section {
+    margin-top: 25px;
+    min-width: 0;
+  }
+
+  .results-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .results-header h2 {
+    font-size: 21px;
+    overflow-wrap: anywhere;
+  }
+
+  .secondary-button {
+    justify-content: center;
+    min-height: 43px;
+  }
+
+  .result-summary {
+    gap: 10px;
+  }
+
+  .filter-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 3px 0 8px;
+    scrollbar-width: thin;
+  }
+
+  .filter-chip {
+    flex: 0 0 auto;
+    min-height: 36px;
+  }
+
+  .claim-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .claim-card {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .claim-card-top {
+    flex-wrap: wrap;
+  }
+
+  .status-badge {
+    white-space: normal;
+  }
+
+  .claim-metadata {
+    flex-wrap: wrap;
+  }
+
+  .evidence-heading {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .evidence-copy {
+    overflow: hidden;
+  }
+
+  .disclaimer {
+    padding: 12px;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 28px;
+    line-height: 1.5;
+    font-size: 9px;
+  }
+
+  /* About modal */
+  .modal-backdrop {
+    padding: 14px;
+  }
+
+  .about-modal {
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px 20px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .page-content {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .input-card,
+  .guide-card {
+    padding: 16px 13px;
+  }
+
+  .hero-points {
+    gap: 9px;
+  }
+
+  .heading-icon {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* Prevent accidental horizontal scrolling */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
